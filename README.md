@@ -16,8 +16,9 @@ Let's connect:
 
 I am a  Software Developer 
 - :zap: Learning  System design 
-- :seedling:Frontend Developer -JavaScript, Rxjs,Typescript ,React, Angular,Ngrx,Redux,Next Js
-- :seedling:Backend Developer - C# , ASP.NET Core ,NodeJs ,Express Js ,MongoDB, Postgresql
+- :robot: AI Engineer - Model Context Protocol (MCP), agentic systems, context engineering, guardrails, observability, voice to action (ElevenLabs, OpenAI)
+- :seedling: Frontend Developer - TypeScript, JavaScript, React, React Native, Next.js, Angular, RxJS, NgRx, Redux
+- :seedling: Backend Developer - C#, ASP.NET Core, Node.js, NestJS, Express, PostgreSQL, MongoDB
 - :zap: Fun fact ,I love writting end to end  Tests
 
  Languages and Tools :
@@ -38,6 +39,9 @@ I am a  Software Developer
           <img src="https://github.com/devicons/devicon/blob/master/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="40" height="40"/>&nbsp;
       <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="express js" alt="express js" width="40" height="40"/>&nbsp;
         <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="Nextjs" alt="Nextjs" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title="C#" alt="C#" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/dotnetcore/dotnetcore-original.svg" title=".NET Core" alt=".NET Core" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" title="NestJS" alt="NestJS" width="40" height="40"/>&nbsp;
 
     
   
